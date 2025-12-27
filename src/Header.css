@@ -1,0 +1,66 @@
+.header {
+  height: 62px;
+  display: flex;
+  align-items: center;
+  background-color: black;
+  position: sticky; /* stick to the top even if page is scrolled down */
+  top: 0;
+  z-index: 100;
+}
+
+.header_logo {
+  width: 92px;
+  object-fit: contain;
+  margin: 0 20px;
+  margin-top: 0px;
+}
+
+.header_search {
+  display: flex;
+  flex: 1;
+  max-width: 800px;
+}
+.header_searchInput {
+  width: 100%;
+}
+.header_searchIcon {
+  padding: 4px;
+  background-color: #cd9042;
+  margin-right: 60px;
+}
+.header_nav {
+  display: flex;
+  justify-content: space-evenly;
+}
+.header_option {
+  flex-direction: column;
+  margin-left: 10px;
+  margin-right: 10px;
+  color: white;
+}
+.header_optionLineOne {
+  width: 80px;
+  display: inline-block;
+}
+
+.header_optionLineTwo {
+  width: 60px;
+  display: inline-block;
+}
+
+.header_optionLineThree {
+  width: 20px;
+  display: inline-block;
+}
+
+.header_basket {
+  margin-left: 28px;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.header_BasketIcon {
+  margin-left: 20px;
+  margin-right: 10px;
+}

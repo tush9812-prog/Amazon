@@ -1,0 +1,54 @@
+.sliderBody {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  margin-right: calc(-50vw + 50%);
+  overflow: hidden;
+}
+
+.sliderBody_image {
+  width: 100%;
+  height: 580px;
+  position: relative;
+}
+
+/* Make the control buttons visible with background */
+.sliderBody .carousel-control-prev,
+.sliderBody .carousel-control-next {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px; /* Fixed width for buttons */
+  height: 50px; /* Fixed height for buttons */
+
+  border-radius: 50%; /* Circular buttons */
+  opacity: 0.7;
+}
+
+/* Position buttons */
+.sliderBody .carousel-control-prev {
+  left: 20px;
+  top: 120px;
+}
+
+.sliderBody .carousel-control-next {
+  right: 20px;
+  top: 120px;
+}
+
+/* Add arrow content using Unicode characters */
+.custom-prev-icon::before,
+.custom-next-icon::before {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-left: 3px solid white;
+  border-bottom: 3px solid white;
+}
+
+.custom-prev-icon::before {
+  transform: rotate(45deg);
+}
+
+.custom-next-icon::before {
+  transform: rotate(-135deg);
+}

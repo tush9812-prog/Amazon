@@ -1,0 +1,59 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+.products {
+  width: 100%;
+  position: absolute;
+  left: 70px;
+  top: 160px;
+  display: flex;
+  gap: 20px;
+  margin-right: 180px;
+
+  /* justify-content: space-evenly; */
+}
+
+.products-layout {
+  border: solid 2px rgb(190, 184, 184);
+  width: 280px;
+  height: 400px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  /* padding: 4px; */
+}
+
+.products-layout > p {
+  margin-left: 40px;
+  padding: 2px;
+}
+
+.products-layout-items {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.layout-items-image {
+  width: 148px;
+  height: 140px;
+  padding: 20px;
+}
+.product-layout-fourth {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  gap: 20px;
+}
+.amazon-business {
+  display: flex;
+  border: solid 2px rgb(190, 184, 184);
+  flex-direction: row;
+  width: 280px;
+
+  background-color: white;
+}

@@ -1,0 +1,18 @@
+.slider_header {
+  background-color: purple;
+  display: flex;
+}
+
+.extra_all {
+  color: white;
+  margin-left: 20px;
+}
+.extra_aI {
+  display: flex;
+  color: white;
+  margin-left: 10px;
+}
+
+.body-content {
+  position: relative;
+}
